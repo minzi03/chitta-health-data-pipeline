@@ -1,0 +1,11 @@
+member_id,purpose,status
+MEMBER-001,care,active
+MEMBER-002,care,inactive
+MEMBER-003,research,active
+MEMBER-004,care,active
+MEMBER-004,research,active
+" member-005 "," CARE "," ACTIVE "
+MEMBER-006,care,revoked
+,care,active
+MEMBER-007,,active
+MEMBER-001,care,inactive

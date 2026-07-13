@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local environment files
+.venv/
+venv/
+env/
+.env
+
+# IDE and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated data (retain only runtime directory placeholders and samples)
+data/input/*
+data/bronze/*
+data/database/*
+!data/input/wearable.csv
+!data/input/consent.csv
+!data/bronze/.gitkeep
+!data/database/.gitkeep
+
+# Logs
+*.log
+
+# DuckDB
+*.duckdb
+*.duckdb.wal
+
+# Generated Parquet
+*.parquet
+*.parquet.tmp-*
+
+# Local task artifacts
+/.agents/
+/.codex/
+/work/
+/outputs/
